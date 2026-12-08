@@ -1,0 +1,61 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="#151923">
+
+    <TextView
+        android:id="@+id/brand"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SCHOOL TIMETABLE"
+        android:textColor="#91A0B8"
+        android:textSize="10sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.08"/>
+
+    <TextView
+        android:id="@+id/day"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:text="Понедельник · 7 декабря"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/subtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text="РАСПИСАНИЕ НА СЕГОДНЯ"
+        android:textColor="#75E0AE"
+        android:textSize="9sp"
+        android:textStyle="bold"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="5dp"
+        android:background="#394252"/>
+
+    <TextView android:id="@+id/lesson1" style="@style/LessonRow" />
+    <TextView android:id="@+id/lesson2" style="@style/LessonRow" />
+    <TextView android:id="@+id/lesson3" style="@style/LessonRow" />
+    <TextView android:id="@+id/lesson4" style="@style/LessonRow" />
+    <TextView android:id="@+id/lesson5" style="@style/LessonRow" />
+    <TextView android:id="@+id/lesson6" style="@style/LessonRow" />
+    <TextView android:id="@+id/lesson7" style="@style/LessonRow" />
+
+    <TextView
+        android:id="@+id/footer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="Автоматически обновляется по дням недели"
+        android:textColor="#77849A"
+        android:textSize="9sp"/>
+</LinearLayout>
